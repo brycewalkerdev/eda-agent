@@ -122,6 +122,14 @@ eHarnessTwist
 eHarnessWire
 eHarnessWireBreak
 eHarnessWireLabel
+eHarnessLayoutConnectionPoint
+eHarnessLayoutLabel
+eHarnessWireData
+eHarnessSpliceData
+eHarnessTwistData
+eHarnessShieldData
+eHarnessCableData
+eHarnessNoConnectData
 eHorizontalCentreAlign
 eImage
 eImperial
